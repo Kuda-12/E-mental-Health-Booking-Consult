@@ -1,0 +1,150 @@
+Certainly! Here's a list of **Final Year Academic Project Topics** for **BSc. Information Technology** students, each **paired with brief documentation**, and guidance on **resources (codes, templates, datasets, APIs, or platforms)** to help you get started immediately.
+
+---
+
+## 🔥 1. **AI-Powered Mental Health Support System**
+
+* **Domain**: Artificial Intelligence, Natural Language Processing, Healthcare
+* **Description**: A web/mobile chatbot that provides mental health support using AI-based sentiment analysis and conversation classification.
+* **Features**: Chatbot, Emotion Detection, Resource Recommendation, Crisis Support
+* **Resources**:
+
+  * Codebase: [GitHub Mental Health Chatbot](https://github.com/Botminds/mental-health-chatbot)
+  * Dataset: [Mental Health Dialogue Dataset (Kaggle)](https://www.kaggle.com/datasets)
+  * API: Google Dialogflow or OpenAI GPT API
+  * Template: React Native or Flutter Mental Health UI Template
+
+---
+
+## 🌍 2. **Campus-Wide Wi-Fi Management & Monitoring System**
+
+* **Domain**: Networking, System Administration, Wireless Communication
+* **Description**: A pay-as-you-go Wi-Fi system for student hostels and campuses, with centralized monitoring.
+* **Features**: User registration, bandwidth control, payment integration, uptime monitor
+* **Resources**:
+
+  * MikroTik/TP-Link routers with Hotspot setup
+  * Raspberry Pi + RADIUS server setup guide
+  * Monitoring: [Netdata](https://learn.netdata.cloud/docs/agent/packaging/installer)
+  * Code: [GitHub Hotspot Billing System](https://github.com/md5crypt/hotspot-billing)
+
+---
+
+## 💳 3. **Online Payment Portal with Mobile Money Integration**
+
+* **Domain**: Fintech, Web Development
+* **Description**: Web portal for online payment of school fees or services with MTN MoMo or Flutterwave integration.
+* **Features**: User login, payment history, API-based transaction verification
+* **Resources**:
+
+  * API: [MTN MoMo API](https://momodeveloper.mtn.com/)
+  * Codebase: Django/Flask or Node.js e-payment integration
+  * Template: Free Tailwind dashboard templates on [TailwindUI](https://tailwindui.com)
+
+---
+
+## 📦 4. **Inventory Management System for Small Businesses**
+
+* **Domain**: Software Development, Databases
+* **Description**: Desktop or web-based inventory tracking system for retail shops or pharmacies.
+* **Features**: Product CRUD, stock alert, reporting, sales logging
+* **Resources**:
+
+  * Language: Java (Swing), C#, or PHP + MySQL
+  * Templates: AdminLTE for web dashboard
+  * Code: [Inventory System in Java](https://github.com/code-projects/java-inventory-system)
+
+---
+
+## 🧾 5. **Student Result Management System**
+
+* **Domain**: Web Application Development
+* **Description**: A digital platform to store, manage, and analyze students' academic performance.
+* **Features**: Grade computation, GPA calculator, transcript generation
+* **Resources**:
+
+  * Codebase: PHP or Laravel + MySQL
+  * Template: [AdminLTE Bootstrap Template](https://adminlte.io/)
+  * Demo: [Result System Code](https://github.com/dapphub/student-grade-portal)
+
+---
+
+## 🔐 6. **Secure File Storage and Sharing Platform**
+
+* **Domain**: Cybersecurity, Web/Cloud Development
+* **Description**: Cloud storage platform with encrypted upload/download and password-protected links.
+* **Features**: AES encryption, File expiry, OTP-based download
+* **Resources**:
+
+  * Backend: Flask/Django or Node.js
+  * Template: Google Drive clone UI (Tailwind or Bootstrap)
+  * Code: [CryptCloud Project](https://github.com/cryptcloud/cryptcloud)
+
+---
+
+## 🤖 7. **AI Resume Analyzer and Job Matcher**
+
+* **Domain**: NLP, Machine Learning
+* **Description**: An AI tool to parse resumes and recommend jobs based on skills and experience.
+* **Features**: PDF parser, job skill extraction, job matching algorithm
+* **Resources**:
+
+  * NLP: Spacy or BERT
+  * Resume Parser: [Pyresparser](https://github.com/OmkarPathak/pyresparser)
+  * Dataset: Job Descriptions Dataset from Kaggle
+  * UI: Bootstrap or Tailwind admin template
+
+---
+
+## 🛒 8. **E-Commerce Platform for Local Vendors**
+
+* **Domain**: Web/Mobile Development
+* **Description**: Online store platform for vendors to list products and manage deliveries (foodstuffs, groceries, etc.).
+* **Features**: Vendor login, product listing, order tracking, payment gateway
+* **Resources**:
+
+  * Stack: MERN (MongoDB, Express, React, Node.js) or Laravel
+  * Code: [Complete React E-Commerce Template](https://github.com/basir/node-react-ecommerce)
+  * Template: [Shop UI - Creative Tim](https://www.creative-tim.com/product/material-kit)
+
+---
+
+## 📱 9. **Mobile-Based Hospital Appointment and Queue System**
+
+* **Domain**: Mobile Dev, Healthcare
+* **Description**: App for patients to book appointments and monitor their position in the hospital queue.
+* **Features**: Appointment booking, queue token generation, notifications
+* **Resources**:
+
+  * Mobile: Flutter or Kotlin
+  * Backend: Firebase or Node.js
+  * Code: [Flutter Hospital App Template](https://github.com/DrutyHospital/flutter-hospital-management)
+
+---
+
+## 📊 10. **Data Analytics Dashboard for University Data**
+
+* **Domain**: Data Science, Visualization
+* **Description**: Web dashboard to analyze university data like admissions, demographics, performance.
+* **Features**: Charts, filters, predictive graphs
+* **Resources**:
+
+  * Tools: Python (Pandas, Plotly, Dash)
+  * Dataset: Simulated university student dataset or local records
+  * Template: Dash Admin Dashboard UI
+
+---
+
+## 🔧 Want Full Project Setup?
+
+I can provide:
+
+* Full code setup with documentation (README, ER diagrams, flowcharts)
+* Deployment guide (Heroku, Firebase, Vercel)
+* Customization (school name, logo, theme)
+
+Just reply with the project(s) you're interested in and I’ll:
+
+* Send download links or
+* Customize the code/setup for your university.
+

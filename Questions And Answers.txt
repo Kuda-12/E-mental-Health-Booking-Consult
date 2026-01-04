@@ -1,0 +1,28 @@
+User Experience Questions
+1. How do you think patients would interact with the website?
+2. What are the most important aspects of user experience for mental health websites?
+3. How can we ensure the website is accessible and user-friendly?
+
+Field Work Analysis at Hospitals
+Observation
+1. how mental healthcare professionals interact with patients.
+2. what are the types of resources and tools they use.
+
+3. Identify potential pain points or areas for improvement.
+
+Consultation with Mental Healthcare Doctors 
+
+Questions to Ask
+1. Current challenges: What are the biggest challenges you face in your daily practice?
+2. Patient engagement: How do you currently engage with patients, and what methods do you find most effective?
+3. Technology usage : Do you currently use any technology or tools to support your practice? If so, what are they, and how do you use them?
+4. Website requirements: What features or functionalities would you like to see in a mental health website?
+5. Patient data management: How do you currently manage patient data, and what security measures do you take?
+
+Field Work Analysis at Hospitals
+Interview Questions
+1. Patient intake process*: Can you walk me through the patient intake process, and what information do you collect?
+2. Treatment plans: How do you develop and implement treatment plans for patients?
+3. Communication: How do you communicate with patients, and what methods do you use to keep them engaged?
+4. Challenges and barriers: What are some common challenges or barriers that patients face in seeking mental health services?
+5. Technology integration :Are there any existing technologies or systems that you use to support patient care?

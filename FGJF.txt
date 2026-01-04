@@ -1,0 +1,78 @@
+Certainly! Here's the full **Introduction section**, including **Background**, **Problem Statement**, **Objectives**, **Research Questions**, **Significance of the Study**, and **Scope of the Study** for your final year project titled:
+
+---
+
+## **Introduction**
+
+### **1.1 Background of the Study**
+
+In today’s digitally-driven society, access to the internet is crucial for academic research, communication, and e-learning. However, many university campuses and student hostels in Ghana still suffer from limited or no access to reliable internet services. Students are often forced to rely on expensive mobile data bundles or unstable hotspot connections, which hinder productivity and limit their ability to access vital academic resources.
+
+A **Pay-As-You-Go (PAYG) high-speed mobile broadband Wi-Fi system** has the potential to bridge this digital divide. By leveraging existing mobile broadband technologies and deploying managed Wi-Fi hotspots, campuses can provide cost-effective, scalable internet access to students. A complementary **Campus-Wide Network Monitoring and Management System** ensures transparency, real-time analytics, bandwidth control, and efficient system maintenance, enabling administrators to optimize internet service delivery across large areas.
+
+This project proposes a solution that combines a community-driven mobile broadband system with campus-wide monitoring infrastructure to support students, academic institutions, and hostel managers in delivering sustainable, affordable internet access.
+
+---
+
+### **1.2 Problem Statement**
+
+Despite the importance of internet access in higher education, many hostels and campuses in Ghana do not have institutional internet service. This results in:
+
+* Students relying heavily on costly mobile data bundles
+* Inconsistent and slow internet connections
+* No centralized way to monitor or manage usage
+* Inability to control bandwidth, track users, or prevent network abuse
+
+The absence of a unified broadband system for campuses not only limits academic performance but also deepens the digital gap among students.
+
+---
+
+### **1.3 Objectives of the Study**
+
+#### **Main Objective**
+
+To design and implement a mobile broadband Pay-As-You-Go high-speed internet Wi-Fi system with a campus-wide monitoring and management platform.
+
+#### **Specific Objectives**
+
+1. To develop a wireless broadband system that supports Pay-As-You-Go internet access.
+2. To implement a captive portal for secure login and data usage monitoring.
+3. To integrate a network monitoring system for bandwidth tracking, user analytics, and system alerts.
+4. To evaluate the effectiveness of the system in providing affordable internet access on campus.
+
+---
+
+### **1.4 Research Questions**
+
+1. How can an affordable, scalable Pay-As-You-Go Wi-Fi solution be implemented for students?
+2. What technologies can ensure secure access control and usage tracking?
+3. How can administrators monitor and manage the entire network across campus in real-time?
+4. What is the cost-benefit of this system compared to existing mobile data alternatives?
+
+---
+
+### **1.5 Significance of the Study**
+
+This project will contribute significantly to the academic and technological advancement of higher education institutions by:
+
+* Enabling access to affordable and reliable internet services
+* Supporting digital inclusion for underconnected students
+* Providing a technical model for other universities or hostels
+* Encouraging ICT innovation in local broadband deployment
+* Reducing dependence on third-party ISPs for on-campus connectivity
+
+---
+
+### **1.6 Scope of the Study**
+
+This study focuses on:
+
+* Deploying a **wireless network infrastructure** using mobile broadband (4G/5G routers)
+* Providing **Pay-As-You-Go internet access** to users via voucher or mobile payment
+* Building a **monitoring dashboard** for real-time bandwidth tracking and system management
+* Targeting student **hostels and campus buildings** within a defined geographical area (e.g., University of Ghana campus)
+* Using tools like MikroTik RouterOS, pfSense, or UniFi for hotspot and network control
+
+---
+
+Would you like the **Literature Review** section next?
